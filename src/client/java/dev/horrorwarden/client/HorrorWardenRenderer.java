@@ -1,6 +1,7 @@
 package dev.horrorwarden.client;
 
 import dev.horrorwarden.HorrorWardenMod;
+import dev.horrorwarden.entity.HorrorWardenEntity;
 import net.minecraft.client.render.entity.EntityRendererFactory;
 import net.minecraft.client.render.entity.MobEntityRenderer;
 import net.minecraft.util.Identifier;
