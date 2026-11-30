@@ -129,8 +129,8 @@ public final class HorrorWardenModel extends EntityModel<HorrorWardenRenderState
         this.hump.pitch = breathe * 0.04f;
         this.leftLeg.pitch = swing * 1.1f;
         this.rightLeg.pitch = -swing * 1.1f;
-        this.leftArm.pitch = -swing * 0.8f;
-        this.rightArm.pitch = swing * 0.8f;
+        this.leftArm.pitch = swing * 0.55f;
+        this.rightArm.pitch = -swing * 0.55f;
         this.leftArm.roll = -0.12f;
         this.rightArm.roll = 0.12f;
         this.leftForearm.pitch = -0.3f;
@@ -169,16 +169,16 @@ public final class HorrorWardenModel extends EntityModel<HorrorWardenRenderState
             }
             case CHARGING -> {
                 float stride = MathHelper.cos(age * 1.15f);
-                this.body.pitch = 0.55f;
-                this.head.pitch = -0.35f;
-                this.leftArm.pitch = -0.65f + stride * 0.55f;
-                this.rightArm.pitch = -0.65f - stride * 0.55f;
-                this.leftArm.roll = -0.22f;
-                this.rightArm.roll = 0.22f;
-                this.leftForearm.pitch = -0.55f;
-                this.rightForearm.pitch = -0.55f;
-                this.leftLeg.pitch = stride * 1.05f;
-                this.rightLeg.pitch = -stride * 1.05f;
+                this.body.pitch = 0.45f;
+                this.head.pitch = -0.25f;
+                this.leftArm.pitch = -0.85f + stride * 0.45f;
+                this.rightArm.pitch = -0.85f - stride * 0.45f;
+                this.leftArm.roll = -0.18f;
+                this.rightArm.roll = 0.18f;
+                this.leftForearm.pitch = -0.65f;
+                this.rightForearm.pitch = -0.65f;
+                this.leftLeg.pitch = stride * 1.0f;
+                this.rightLeg.pitch = -stride * 1.0f;
                 this.jaws(0.75f);
             }
             case SONIC_WINDUP -> {
