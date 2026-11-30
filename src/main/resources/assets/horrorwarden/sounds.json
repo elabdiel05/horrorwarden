@@ -1,0 +1,38 @@
+{
+"entity.horror_warden.emerge": {
+"subtitle": "subtitles.entity.horror_warden.emerge",
+"sounds": [ "horrorwarden:entity/horror_warden/emerge" ]
+},
+"entity.horror_warden.roar": {
+"subtitle": "subtitles.entity.horror_warden.roar",
+"sounds": [ "horrorwarden:entity/horror_warden/roar" ]
+},
+"entity.horror_warden.sonic_charge": {
+"subtitle": "subtitles.entity.horror_warden.sonic_charge",
+"sounds": [ "horrorwarden:entity/horror_warden/sonic_charge" ]
+},
+"entity.horror_warden.sonic_boom": {
+"subtitle": "subtitles.entity.horror_warden.sonic_boom",
+"sounds": [ "horrorwarden:entity/horror_warden/sonic_boom" ]
+},
+"entity.horror_warden.attack_impact": {
+"subtitle": "subtitles.entity.horror_warden.attack_impact",
+"sounds": [ "horrorwarden:entity/horror_warden/attack_impact" ]
+},
+"entity.horror_warden.ambient": {
+"subtitle": "subtitles.entity.horror_warden.ambient",
+"sounds": [ "horrorwarden:entity/horror_warden/ambient" ]
+},
+"entity.horror_warden.hurt": {
+"subtitle": "subtitles.entity.horror_warden.hurt",
+"sounds": [ "horrorwarden:entity/horror_warden/hurt" ]
+},
+"entity.horror_warden.death": {
+"subtitle": "subtitles.entity.horror_warden.death",
+"sounds": [ "horrorwarden:entity/horror_warden/death" ]
+},
+"entity.horror_warden.step": {
+"subtitle": "subtitles.entity.horror_warden.step",
+"sounds": [ "horrorwarden:entity/horror_warden/step" ]
+}
+}

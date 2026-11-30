@@ -1,0 +1,13 @@
+{
+"entity.horrorwarden.horror_warden": "Horror Warden",
+"item.horrorwarden.horror_warden_spawn_egg": "Huevo generador de Horror Warden",
+"subtitles.entity.horror_warden.emerge": "El Horror Warden emerge",
+"subtitles.entity.horror_warden.roar": "El Horror Warden ruge",
+"subtitles.entity.horror_warden.sonic_charge": "El Horror Warden carga un rayo sonico",
+"subtitles.entity.horror_warden.sonic_boom": "El Horror Warden dispara un rayo sonico",
+"subtitles.entity.horror_warden.attack_impact": "El Horror Warden golpea",
+"subtitles.entity.horror_warden.ambient": "El Horror Warden gruñe",
+"subtitles.entity.horror_warden.hurt": "El Horror Warden se queja",
+"subtitles.entity.horror_warden.death": "El Horror Warden muere",
+"subtitles.entity.horror_warden.step": "El Horror Warden camina"
+}

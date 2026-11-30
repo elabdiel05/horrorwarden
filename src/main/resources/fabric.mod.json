@@ -1,0 +1,24 @@
+{
+"schemaVersion": 1,
+"id": "horrorwarden",
+"version": "${version}",
+"name": "Horror Warden",
+"description": "Standalone horror Warden boss with custom sounds, phases and shrieker integration.",
+"authors": [],
+"license": "MIT",
+"environment": "*",
+"entrypoints": {
+"main": [
+  "dev.horrorwarden.HorrorWardenMod"
+],
+"client": [
+  "dev.horrorwarden.client.HorrorWardenClient"
+]
+},
+"depends": {
+"fabricloader": ">=0.16.10",
+"minecraft": "~1.21.4",
+"java": ">=21",
+"fabric-api": "*"
+}
+}

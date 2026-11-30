@@ -1,0 +1,13 @@
+{
+"entity.horrorwarden.horror_warden": "Horror Warden",
+"item.horrorwarden.horror_warden_spawn_egg": "Horror Warden Spawn Egg",
+"subtitles.entity.horror_warden.emerge": "Horror Warden emerges",
+"subtitles.entity.horror_warden.roar": "Horror Warden roars",
+"subtitles.entity.horror_warden.sonic_charge": "Horror Warden charges a sonic boom",
+"subtitles.entity.horror_warden.sonic_boom": "Horror Warden fires a sonic boom",
+"subtitles.entity.horror_warden.attack_impact": "Horror Warden strikes",
+"subtitles.entity.horror_warden.ambient": "Horror Warden growls",
+"subtitles.entity.horror_warden.hurt": "Horror Warden hurts",
+"subtitles.entity.horror_warden.death": "Horror Warden dies",
+"subtitles.entity.horror_warden.step": "Horror Warden steps"
+}
