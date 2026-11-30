@@ -19,6 +19,7 @@ import net.minecraft.entity.mob.HostileEntity;
 import net.minecraft.entity.mob.MobEntity;
 import net.minecraft.entity.player.PlayerEntity;
 import net.minecraft.particle.BlockStateParticleEffect;
+import net.minecraft.particle.DustParticleEffect;
 import net.minecraft.particle.ParticleTypes;
 import net.minecraft.server.world.ServerWorld;
 import net.minecraft.sound.SoundEvent;
@@ -408,7 +409,7 @@ private void fireSonic(ServerWorld world, @Nullable LivingEntity target) {
     int steps = MathHelper.floor(beam);
     for (int i = 1; i <= steps; i++) {
         Vec3d p = start.add(n.multiply(i));
-        world.spawnParticles(ParticleTypes.SONIC_BOOM, p.x, p.y, p.z, 1, 0.0, 0.0, 0.0, 0.0);
+        world.spawnParticles(new DustParticleEffect(0x9E0612, 1.7f), p.x, p.y, p.z, 5, 0.14, 0.14, 0.14, 0.02);
     }
 
     boolean blocked = beam < dist - 0.5;

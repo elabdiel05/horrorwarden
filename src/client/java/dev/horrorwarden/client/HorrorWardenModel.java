@@ -168,13 +168,18 @@ public final class HorrorWardenModel extends EntityModel<HorrorWardenRenderState
                 this.jaws(p * 0.8f);
             }
             case CHARGING -> {
-                this.body.pitch = 0.85f;
-                this.head.pitch = -0.55f;
-                this.leftArm.pitch = 1.3f + MathHelper.sin(age * 1.2f) * 0.3f;
-                this.rightArm.pitch = 1.3f - MathHelper.sin(age * 1.2f) * 0.3f;
-                this.leftLeg.pitch = MathHelper.cos(age * 1.1f);
-                this.rightLeg.pitch = -MathHelper.cos(age * 1.1f);
-                this.jaws(0.6f);
+                float stride = MathHelper.cos(age * 1.15f);
+                this.body.pitch = 0.55f;
+                this.head.pitch = -0.35f;
+                this.leftArm.pitch = -0.65f + stride * 0.55f;
+                this.rightArm.pitch = -0.65f - stride * 0.55f;
+                this.leftArm.roll = -0.22f;
+                this.rightArm.roll = 0.22f;
+                this.leftForearm.pitch = -0.55f;
+                this.rightForearm.pitch = -0.55f;
+                this.leftLeg.pitch = stride * 1.05f;
+                this.rightLeg.pitch = -stride * 1.05f;
+                this.jaws(0.75f);
             }
             case SONIC_WINDUP -> {
                 float p = MathHelper.clamp(t / 30.0f, 0.0f, 1.0f);
